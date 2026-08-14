@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a5f,100:38bdf8&height=200&section=header&text=Ufukcan%20Ser%C3%A7emeli&fontSize=48&fontColor=ffffff&animation=fadeIn&desc=AI%20Workflows%20%26%20System%20Thinking&descSize=20&descAlignY=70" alt="banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a5f,100:38bdf8&height=200&section=header&text=Ufukcan%20Ser%C3%A7emeli&fontSize=48&fontColor=ffffff&animation=fadeIn&desc=AI%20Workflows%20%26amp%3B%20System%20Thinking&descSize=20&descAlignY=70" alt="banner" />
 
 <a href="https://sercemelufuk.com"><img src="https://img.shields.io/badge/Portfolio-sercemelufuk.com-38bdf8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
 <a href="mailto:contact@sercemelufuk.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
