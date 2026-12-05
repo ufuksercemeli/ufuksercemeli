@@ -22,9 +22,23 @@ I started with **web design**, spent a few years in **IT operations**, and moved
 ## Toolbox
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cnuxtjs%2Cvue%2Creact%2Cgo%2Crust%2Ctauri%2Cbun&theme=dark" /><img src="https://skillicons.dev/icons?i=ts,nuxtjs,vue,react,go,rust,tauri,bun&theme=light" alt="TypeScript, Nuxt, Vue, React, Go, Rust, Tauri, Bun" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts&theme=dark" /><img src="https://skillicons.dev/icons?i=ts&theme=light" width="48" height="48" alt="TypeScript" title="TypeScript" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=nuxtjs&theme=dark" /><img src="https://skillicons.dev/icons?i=nuxtjs&theme=light" width="48" height="48" alt="Nuxt" title="Nuxt" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=vue&theme=dark" /><img src="https://skillicons.dev/icons?i=vue&theme=light" width="48" height="48" alt="Vue" title="Vue" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=react&theme=dark" /><img src="https://skillicons.dev/icons?i=react&theme=light" width="48" height="48" alt="React" title="React" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=go&theme=dark" /><img src="https://skillicons.dev/icons?i=go&theme=light" width="48" height="48" alt="Go" title="Go" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=rust&theme=dark" /><img src="https://skillicons.dev/icons?i=rust&theme=light" width="48" height="48" alt="Rust" title="Rust" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=tauri&theme=dark" /><img src="https://skillicons.dev/icons?i=tauri&theme=light" width="48" height="48" alt="Tauri" title="Tauri" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=bun&theme=dark" /><img src="https://skillicons.dev/icons?i=bun&theme=light" width="48" height="48" alt="Bun" title="Bun" /></picture>
   <br />
-  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql%2Cdocker%2Cgithubactions%2Ccloudflare%2Clinux%2Cpython%2Cphp%2Cgit&theme=dark" /><img src="https://skillicons.dev/icons?i=mysql,docker,githubactions,cloudflare,linux,python,php,git&theme=light" alt="MySQL, Docker, GitHub Actions, Cloudflare, Linux, Python, PHP, Git" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql&theme=dark" /><img src="https://skillicons.dev/icons?i=mysql&theme=light" width="48" height="48" alt="MySQL" title="MySQL" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=docker&theme=dark" /><img src="https://skillicons.dev/icons?i=docker&theme=light" width="48" height="48" alt="Docker" title="Docker" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=githubactions&theme=dark" /><img src="https://skillicons.dev/icons?i=githubactions&theme=light" width="48" height="48" alt="GitHub Actions" title="GitHub Actions" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cloudflare&theme=dark" /><img src="https://skillicons.dev/icons?i=cloudflare&theme=light" width="48" height="48" alt="Cloudflare" title="Cloudflare" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=linux&theme=dark" /><img src="https://skillicons.dev/icons?i=linux&theme=light" width="48" height="48" alt="Linux" title="Linux" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python&theme=dark" /><img src="https://skillicons.dev/icons?i=python&theme=light" width="48" height="48" alt="Python" title="Python" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=php&theme=dark" /><img src="https://skillicons.dev/icons?i=php&theme=light" width="48" height="48" alt="PHP" title="PHP" /></picture>
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git&theme=dark" /><img src="https://skillicons.dev/icons?i=git&theme=light" width="48" height="48" alt="Git" title="Git" /></picture>
 </p>
 
 ## Open source
