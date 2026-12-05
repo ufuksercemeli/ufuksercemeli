@@ -10,14 +10,38 @@
 
 </div>
 
-## About me 👋
+## About me
 
-I started with **web design**, spent a few years in **IT operations**, and moved into **software development**. That route taught me to care about both sides: how something feels to use, and what keeps it running.
+I'm a developer based in Ankara. My career started with web design, where I learned to think about interfaces, visual composition and how a digital product feels to the person using it. My first step was an internship at Altınbaş University, building with WordPress and Elementor. The more I did it, the more I wanted to know what was going on underneath.
 
-- 🧠 Into **AI, automation and LLM-powered workflows**
-- 🎓 Drawn to **education technology** — tools people in schools actually use
-- 🛠️ I like taking an idea all the way: design, code, server
-- ☕ Always up for a coffee and a good project conversation
+I found out during a web developer internship at Picus Security. I worked with Go and Python inside a real product development process, and software stopped being just a tool for me and became a way of thinking. Being able to build behind the interface as well changed how I approach a problem.
+
+After that I spent more than 2.5 years as an IT specialist at Uğur Schools. I looked after the IT infrastructure, worked to keep systems running and organised technical support. I got a lot of hands-on troubleshooting there, and practice in turning what an institution needs into something technical that works.
+
+These days I mostly build for education: software for running a school, tools for managing smart boards and devices across campuses, and a platform around online coding lessons. I write mainly TypeScript with Nuxt and Vue, use Go for services and device agents, reach for Rust and Tauri on the desktop, and deploy with Docker on Linux servers.
+
+I'm especially interested in AI and automation. I want to put LLMs into real workflows, build tools that take repetitive work off people's hands, and understand how AI fits inside a system as one of its layers. I still have plenty to learn there, and I enjoy that.
+
+Game testing is a hobby I never dropped. It helps in my day job too, because it trains me to test methodically, notice patterns in how things break and look at a screen the way a user would.
+
+<details>
+<summary><b>Türkçe okumak için tıklayın</b></summary>
+
+### Hakkımda
+
+Ankara'da yaşayan bir geliştiriciyim. Kariyerim web tasarımla başladı. Arayüzü, görsel düzeni ve dijital bir ürünün kullanan kişiye ne hissettirdiğini düşünmeyi orada öğrendim. İlk adımım Altınbaş Üniversitesi'nde WordPress ve Elementor ile çalıştığım stajdı. Uğraştıkça işin arka tarafında neler döndüğünü merak etmeye başladım.
+
+Bunu Picus Security'deki web geliştirici stajımda gördüm. Gerçek bir ürün geliştirme sürecinde Go ve Python ile çalıştım. Yazılım benim için yalnızca bir araç olmaktan çıkıp bir düşünme biçimine dönüştü. Arayüzün arkasında da bir şeyler kurabilmek, probleme yaklaşımımı değiştirdi.
+
+Sonrasında Uğur Okulları'nda 2,5 yıldan uzun süre bilgi işlem uzmanı olarak çalıştım. Bilişim altyapısıyla ilgilendim, sistemlerin kesintisiz çalışması için uğraştım ve teknik destek süreçlerini düzenledim. Orada bol bol sahada sorun çözdüm, bir kurumun ihtiyacını çalışan bir teknik çözüme çevirmeyi de pratikte öğrendim.
+
+Bugünlerde daha çok eğitim alanında üretiyorum: okul yönetimi için yazılım, kampüslerdeki akıllı tahta ve cihazları yönetmek için araçlar ve online kodlama dersleri çevresinde bir platform. Ağırlıklı olarak TypeScript, Nuxt ve Vue yazıyorum. Servislerde ve cihaz ajanlarında Go, masaüstünde Rust ve Tauri kullanıyorum. Yayına Linux sunucularda Docker ile alıyorum.
+
+En çok yapay zekâ ve otomasyon ilgimi çekiyor. LLM'leri gerçek iş akışlarına yerleştirmek, insanların üzerinden tekrar eden işleri alan araçlar yapmak ve yapay zekânın bir sistemin katmanlarından biri olarak nasıl çalıştığını anlamak istiyorum. Bu konuda öğrenecek çok şeyim var ve bundan keyif alıyorum.
+
+Oyun testi hiç bırakmadığım bir hobi. İşime de yarıyor, çünkü düzenli test etmeyi, hataların nasıl tekrarladığını fark etmeyi ve ekrana kullanıcının gözünden bakmayı öğretiyor.
+
+</details>
 
 ## Toolbox
 
@@ -59,7 +83,7 @@ I started with **web design**, spent a few years in **IT operations**, and moved
 | **2021 – 2022** | Web Developer *(Internship)* | Picus Security |
 | **2021** | Web Designer *(Internship)* | Altınbaş University |
 
-🎓 **Associate's Degree, Computer Science** — Sakarya University of Applied Sciences *(2020 – 2022)*
+**Associate's Degree, Computer Science** — Sakarya University of Applied Sciences *(2020 – 2022)*
 
 ## Also part of my story
 
