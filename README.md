@@ -1,11 +1,11 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" /><img src="assets/header.svg" width="100%" alt="Ufuk Serçemeli — developer in Ankara" /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg" /><img src="assets/banner.svg" width="100%" alt="Ufuk Serçemeli — developer in Ankara" /></picture>
 
 <p>
-  <a href="https://sercemelufuk.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Portfolio-sercemelufuk.com-0f766e?style=flat-square&labelColor=0f2422" /><img src="https://img.shields.io/badge/Portfolio-sercemelufuk.com-0f766e?style=flat-square&labelColor=ecfdf8" alt="Portfolio" /></picture></a>
-  <a href="https://www.linkedin.com/in/sercemelufuk"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LinkedIn-sercemelufuk-0f766e?style=flat-square&labelColor=0f2422" /><img src="https://img.shields.io/badge/LinkedIn-sercemelufuk-0f766e?style=flat-square&labelColor=ecfdf8" alt="LinkedIn" /></picture></a>
-  <a href="mailto:contact@sercemelufuk.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-contact-0f766e?style=flat-square&labelColor=0f2422" /><img src="https://img.shields.io/badge/Email-contact-0f766e?style=flat-square&labelColor=ecfdf8" alt="Email" /></picture></a>
+  <a href="https://sercemelufuk.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Portfolio-sercemelufuk.com-6d5ce8?style=flat-square&labelColor=1c222d" /><img src="https://img.shields.io/badge/Portfolio-sercemelufuk.com-6d5ce8?style=flat-square&labelColor=f5f3ef" alt="Portfolio" /></picture></a>
+  <a href="https://www.linkedin.com/in/sercemelufuk"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LinkedIn-sercemelufuk-6d5ce8?style=flat-square&labelColor=1c222d" /><img src="https://img.shields.io/badge/LinkedIn-sercemelufuk-6d5ce8?style=flat-square&labelColor=f5f3ef" alt="LinkedIn" /></picture></a>
+  <a href="mailto:contact@sercemelufuk.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-contact-6d5ce8?style=flat-square&labelColor=1c222d" /><img src="https://img.shields.io/badge/Email-contact-6d5ce8?style=flat-square&labelColor=f5f3ef" alt="Email" /></picture></a>
 </p>
 
 </div>
