@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="380" viewBox="0 0 1200 380" role="img" aria-label="Ufuk Serçemeli — NO DEFAULT"><defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#161b22"/><stop offset="1" stop-color="#0b1730"/></linearGradient>
+<linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#5ab6ff"/><stop offset="1" stop-color="#5ab6ff"/></linearGradient>
+<pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.5" fill="#1d3566"/></pattern>
+<linearGradient id="fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0.45" stop-color="#000"/><stop offset="1" stop-color="#fff"/></linearGradient>
+<mask id="m"><rect width="1200" height="380" fill="url(#fade)"/></mask></defs>
+<rect x="1" y="1" width="1198" height="378" rx="24" fill="url(#bg)" stroke="#30363d" stroke-width="2"/>
+<rect x="1" y="1" width="1198" height="378" rx="24" fill="url(#dots)" mask="url(#m)"/>
+<text x="72" y="92" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="20" font-weight="600" fill="#5ab6ff" letter-spacing="3">NO DEFAULT · ANKARA, TÜRKİYE</text>
+<text x="68" y="180" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="72" font-weight="800" fill="#f1f5f9" letter-spacing="-2">Ufuk Serçemeli</text>
+<text x="72" y="232" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="28" font-weight="400" fill="#c3ccd8">I build software for schools, brands and institutions.</text>
+<rect x="72" y="268" width="96" height="6" rx="3" fill="url(#ac)"/>
+<text x="72" y="322" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="24" font-weight="600" fill="#f1f5f9">“Varsayılanı değil, farkı seç.”</text>
+<text x="448" y="322" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="400" fill="#94a3b8">Don’t pick the default. Pick the difference.</text></svg>

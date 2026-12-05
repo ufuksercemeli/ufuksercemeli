@@ -1,81 +1,55 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a5f,100:38bdf8&height=200&section=header&text=Ufukcan%20Ser%C3%A7emeli&fontSize=48&fontColor=ffffff&animation=fadeIn&desc=AI%20Workflows%20%26amp%3B%20System%20Thinking&descSize=20&descAlignY=70" alt="banner" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" /><img src="assets/header.svg" width="100%" alt="Ufuk Serçemeli — NO DEFAULT. I build software for schools, brands and institutions." /></picture>
 
-<a href="https://sercemelufuk.com"><img src="https://img.shields.io/badge/Portfolio-sercemelufuk.com-38bdf8?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
-<a href="mailto:contact@sercemelufuk.com"><img src="https://img.shields.io/badge/Email-Contact%20Me-0ea5e9?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
-<img src="https://img.shields.io/badge/Open%20to%20Work-Remote-22c55e?style=for-the-badge&logo=homeassistant&logoColor=white" alt="Open to Work" />
-<img src="https://img.shields.io/badge/Ankara-T%C3%BCrkiye-ef4444?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
+<p>
+  <a href="https://nodefaulthq.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/NO%20DEFAULT-nodefaulthq.com-0756f9?style=flat-square&labelColor=0b1730" /><img src="https://img.shields.io/badge/NO%20DEFAULT-nodefaulthq.com-0756f9?style=flat-square&labelColor=eef4ff" alt="NO DEFAULT" /></picture></a>
+  <a href="https://sercemelufuk.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Portfolio-sercemelufuk.com-0369a1?style=flat-square&labelColor=0f2a40" /><img src="https://img.shields.io/badge/Portfolio-sercemelufuk.com-0369a1?style=flat-square&labelColor=e0f2fe" alt="Portfolio" /></picture></a>
+  <a href="mailto:contact@sercemelufuk.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-contact-047857?style=flat-square&labelColor=0b3128" /><img src="https://img.shields.io/badge/Email-contact-047857?style=flat-square&labelColor=d1fae5" alt="Email" /></picture></a>
+</p>
 
 </div>
 
-## 👋 Hello, I'm Ufukcan
+## Hi, I'm Ufuk 👋
 
-I started with **web design** and evolved into **software development and IT operations**, combining user-focused thinking with strong technical depth.
+I started with **web design**, moved through **IT operations**, and now work with the team at **[NO DEFAULT](https://nodefaulthq.com)** — mostly **education technology**: from the school office to the smart board in the classroom.
 
-Currently I focus on **AI, automation, and LLM-powered systems** — and I'm open to remote roles in product-driven, curious teams.
+## What we build at NO DEFAULT
 
-```text
-Web Design ──▶ Software Development ──▶ IT Operations ──▶ AI & Automation
-```
-
-- 🧠 Building **LLM-powered workflows** and automation systems
-- 🖥️ 2.5+ years of hands-on **IT infrastructure & system administration**
-- 🌐 Full journey: WordPress/CMS → Python, Go, PHP backends → Docker-first platforms
-- ☕ Always up for a conversation over coffee about new projects & ideas
-
----
-
-## 🚀 Featured Project
+These are company products, built by a team — I'm one of the people behind them.
 
 <table>
-<tr>
-<td width="70%">
-
-### 📡 Montito — Infrastructure Monitoring Platform
-
-Modern, **on-prem** infrastructure monitoring platform designed for enterprise IT teams. Combines lightweight native agents and secure **SNMP v3** polling with a **Docker-first** server architecture. Delivers deep system inventory, real-time metrics, and observability-style dashboards from a single unified interface — built for scalability, security, and **air-gapped environments**.
-
-<a href="https://github.com/ufuksercemeli/montito_app"><img src="https://img.shields.io/badge/View%20Repository-181717?style=flat-square&logo=github&logoColor=white" alt="Repo" /></a>
-
-</td>
-<td width="30%" align="center">
-
-<img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" /><br/><br/>
-<img src="https://img.shields.io/badge/Fiber-2D3748?style=flat-square&logo=go&logoColor=00ADD8" alt="Fiber" /><br/><br/>
-<img src="https://img.shields.io/badge/Vue.js-4FC08D?style=flat-square&logo=vuedotjs&logoColor=white" alt="Vue" /><br/><br/>
-<img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
-
-</td>
-</tr>
+  <tr>
+    <td width="72" align="center"><a href="https://nodefaulthq.com"><img src="assets/mark-nodefault.svg" width="48" alt="NO DEFAULT" /></a></td>
+    <td><a href="https://nodefaulthq.com"><b>NO DEFAULT</b></a><br />Independent tech studio: software, education technology and digital products.<br /><sub>nodefaulthq.com</sub></td>
+  </tr>
+  <tr>
+    <td width="72" align="center"><a href="https://akilliokulos.com"><img src="assets/mark-aos.svg" width="48" alt="AOS — Akıllı Okul Sistemleri" /></a></td>
+    <td><a href="https://akilliokulos.com"><b>AOS — Akıllı Okul Sistemleri</b></a><br />School operations in one system: fault tickets, inventory, appointments, parent portal.<br /><sub>akilliokulos.com</sub></td>
+  </tr>
+  <tr>
+    <td width="72" align="center"><a href="https://takip.akilliokulos.com"><img src="assets/mark-takip.svg" width="48" alt="AOS Takip" /></a></td>
+    <td><a href="https://takip.akilliokulos.com"><b>AOS Takip</b></a><br />Smart boards, cameras and campuses, managed from one place.<br /><sub>takip.akilliokulos.com</sub></td>
+  </tr>
+  <tr>
+    <td width="72" align="center"><a href="https://nodefaulthq.academy"><img src="assets/mark-academy.svg" width="48" alt="NODEFAULT Academy" /></a></td>
+    <td><a href="https://nodefaulthq.academy"><b>NODEFAULT Academy</b></a><br />Live online coding and robotics lessons for grades 2–7.<br /><sub>nodefaulthq.academy</sub></td>
+  </tr>
 </table>
 
----
+## Toolbox
 
-## 🛠️ Tech Stack
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=ts%2Cnuxtjs%2Cvue%2Creact%2Cgo%2Crust%2Ctauri%2Cbun&theme=dark" /><img src="https://skillicons.dev/icons?i=ts,nuxtjs,vue,react,go,rust,tauri,bun&theme=light" alt="TypeScript, Nuxt, Vue, React, Go, Rust, Tauri, Bun" /></picture>
+  <br />
+  <picture><source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mysql%2Cdocker%2Cgithubactions%2Ccloudflare%2Clinux%2Cpython%2Cphp%2Cgit&theme=dark" /><img src="https://skillicons.dev/icons?i=mysql,docker,githubactions,cloudflare,linux,python,php,git&theme=light" alt="MySQL, Docker, GitHub Actions, Cloudflare, Linux, Python, PHP, Git" /></picture>
+</p>
 
-<div align="center">
+## Open source
 
-**Languages & Backend**
+**[Montito](https://github.com/ufuksercemeli/montito_app)** — on-prem infrastructure monitoring with lightweight agents and SNMP v3 polling. `Go` `Vue` `Docker`
 
-<img src="https://skillicons.dev/icons?i=go,python,php,js,html,css&theme=dark" alt="Languages" />
-
-**Frameworks & Tools**
-
-<img src="https://skillicons.dev/icons?i=vue,docker,git,github,wordpress,linux&theme=dark" alt="Tools" />
-
-**Focus Areas**
-
-<img src="https://img.shields.io/badge/AI%20Workflows-38bdf8?style=for-the-badge" alt="AI Workflows" />
-<img src="https://img.shields.io/badge/LLM%20Systems-818cf8?style=for-the-badge" alt="LLM Systems" />
-<img src="https://img.shields.io/badge/Automation-34d399?style=for-the-badge" alt="Automation" />
-<img src="https://img.shields.io/badge/System%20Thinking-fbbf24?style=for-the-badge" alt="System Thinking" />
-
-</div>
-
----
-
-## 💼 Experience
+## Experience
 
 | Period | Role | Company |
 |---|---|---|
@@ -88,29 +62,7 @@ Modern, **on-prem** infrastructure monitoring platform designed for enterprise I
 
 ---
 
-## 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=ufuksercemeli&theme=tokyonight" alt="GitHub Profile Summary" />
-
-<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=ufuksercemeli&theme=tokyonight" alt="Repos per Language" />
-<img height="180" src="https://streak-stats.demolab.com/?user=ufuksercemeli&theme=tokyonight&hide_border=true&background=1a1b27" alt="Streak" />
-
-<img src="https://ghchart.rshah.org/38bdf8/ufuksercemeli" alt="Contribution Graph" width="90%" />
-
-</div>
-
----
-
-<div align="center">
-
-### 💬 Let's turn your ideas into code
-
-Reach out for new projects, consulting, business proposals — or a conversation over coffee. ☕
-
-<a href="https://sercemelufuk.com"><img src="https://img.shields.io/badge/🌐%20sercemelufuk.com-0f172a?style=for-the-badge" alt="Website" /></a>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:38bdf8,50:1e3a5f,100:0f172a&height=120&section=footer" alt="footer" />
-
-</div>
+<p align="center">
+  Got a school, a brand or an idea that shouldn't look like everyone else's?<br />
+  <a href="mailto:contact@sercemelufuk.com"><b>Let's talk →</b></a>
+</p>
