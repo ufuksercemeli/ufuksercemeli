@@ -1,41 +1,23 @@
 <div align="center">
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" /><img src="assets/header.svg" width="100%" alt="Ufuk Serçemeli — NO DEFAULT. I build software for schools, brands and institutions." /></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.svg" /><img src="assets/header.svg" width="100%" alt="Ufuk Serçemeli — developer in Ankara" /></picture>
 
 <p>
-  <a href="https://nodefaulthq.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/NO%20DEFAULT-nodefaulthq.com-0756f9?style=flat-square&labelColor=0b1730" /><img src="https://img.shields.io/badge/NO%20DEFAULT-nodefaulthq.com-0756f9?style=flat-square&labelColor=eef4ff" alt="NO DEFAULT" /></picture></a>
-  <a href="https://sercemelufuk.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Portfolio-sercemelufuk.com-0369a1?style=flat-square&labelColor=0f2a40" /><img src="https://img.shields.io/badge/Portfolio-sercemelufuk.com-0369a1?style=flat-square&labelColor=e0f2fe" alt="Portfolio" /></picture></a>
-  <a href="mailto:contact@sercemelufuk.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-contact-047857?style=flat-square&labelColor=0b3128" /><img src="https://img.shields.io/badge/Email-contact-047857?style=flat-square&labelColor=d1fae5" alt="Email" /></picture></a>
+  <a href="https://sercemelufuk.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Portfolio-sercemelufuk.com-0f766e?style=flat-square&labelColor=0f2422" /><img src="https://img.shields.io/badge/Portfolio-sercemelufuk.com-0f766e?style=flat-square&labelColor=ecfdf8" alt="Portfolio" /></picture></a>
+  <a href="https://www.linkedin.com/in/sercemelufuk"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/LinkedIn-sercemelufuk-0f766e?style=flat-square&labelColor=0f2422" /><img src="https://img.shields.io/badge/LinkedIn-sercemelufuk-0f766e?style=flat-square&labelColor=ecfdf8" alt="LinkedIn" /></picture></a>
+  <a href="mailto:contact@sercemelufuk.com"><picture><source media="(prefers-color-scheme: dark)" srcset="https://img.shields.io/badge/Email-contact-0f766e?style=flat-square&labelColor=0f2422" /><img src="https://img.shields.io/badge/Email-contact-0f766e?style=flat-square&labelColor=ecfdf8" alt="Email" /></picture></a>
 </p>
 
 </div>
 
-## Hi, I'm Ufuk 👋
+## About me 👋
 
-I started with **web design**, moved through **IT operations**, and now work with the team at **[NO DEFAULT](https://nodefaulthq.com)** — mostly **education technology**: from the school office to the smart board in the classroom.
+I started with **web design**, spent a few years in **IT operations**, and moved into **software development**. That route taught me to care about both sides: how something feels to use, and what keeps it running.
 
-## What we build at NO DEFAULT
-
-These are company products, built by a team — I'm one of the people behind them.
-
-<table>
-  <tr>
-    <td width="72" align="center"><a href="https://nodefaulthq.com"><img src="assets/mark-nodefault.svg" width="48" alt="NO DEFAULT" /></a></td>
-    <td><a href="https://nodefaulthq.com"><b>NO DEFAULT</b></a><br />Independent tech studio: software, education technology and digital products.<br /><sub>nodefaulthq.com</sub></td>
-  </tr>
-  <tr>
-    <td width="72" align="center"><a href="https://akilliokulos.com"><img src="assets/mark-aos.svg" width="48" alt="AOS — Akıllı Okul Sistemleri" /></a></td>
-    <td><a href="https://akilliokulos.com"><b>AOS — Akıllı Okul Sistemleri</b></a><br />School operations in one system: fault tickets, inventory, appointments, parent portal.<br /><sub>akilliokulos.com</sub></td>
-  </tr>
-  <tr>
-    <td width="72" align="center"><a href="https://takip.akilliokulos.com"><img src="assets/mark-takip.svg" width="48" alt="AOS Takip" /></a></td>
-    <td><a href="https://takip.akilliokulos.com"><b>AOS Takip</b></a><br />Smart boards, cameras and campuses, managed from one place.<br /><sub>takip.akilliokulos.com</sub></td>
-  </tr>
-  <tr>
-    <td width="72" align="center"><a href="https://nodefaulthq.academy"><img src="assets/mark-academy.svg" width="48" alt="NODEFAULT Academy" /></a></td>
-    <td><a href="https://nodefaulthq.academy"><b>NODEFAULT Academy</b></a><br />Live online coding and robotics lessons for grades 2–7.<br /><sub>nodefaulthq.academy</sub></td>
-  </tr>
-</table>
+- 🧠 Into **AI, automation and LLM-powered workflows**
+- 🎓 Drawn to **education technology** — tools people in schools actually use
+- 🛠️ I like taking an idea all the way: design, code, server
+- ☕ Always up for a coffee and a good project conversation
 
 ## Toolbox
 
@@ -60,9 +42,13 @@ These are company products, built by a team — I'm one of the people behind the
 
 🎓 **Associate's Degree, Computer Science** — Sakarya University of Applied Sciences *(2020 – 2022)*
 
+## Also part of my story
+
+**[NO DEFAULT](https://nodefaulthq.com)** is where a part of my work lives today. Some of what I put my time into there: [AOS](https://akilliokulos.com) (school operations), [AOS Takip](https://takip.akilliokulos.com) (smart boards and devices) and [NODEFAULT Academy](https://nodefaulthq.academy) (online coding lessons).
+
 ---
 
 <p align="center">
-  Got a school, a brand or an idea that shouldn't look like everyone else's?<br />
+  Got an idea, a question, or just want to say hi?<br />
   <a href="mailto:contact@sercemelufuk.com"><b>Let's talk →</b></a>
 </p>
